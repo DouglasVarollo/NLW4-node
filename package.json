@@ -17,7 +17,7 @@
     "nodemailer": "^10.1.4",
     "reflect-metadata": "^0.1.13",
     "sqlite3": "^5.0.2",
-    "typeorm": "^0.2.31",
+    "typeorm": "^0.3.31",
     "uuid": "^8.3.2",
     "yup": "^0.32.9"
   },

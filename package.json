@@ -16,7 +16,7 @@
     "handlebars": "^4.7.10",
     "nodemailer": "^10.1.4",
     "reflect-metadata": "^0.1.13",
-    "sqlite3": "^5.0.2",
+    "sqlite3": "^5.1.5",
     "typeorm": "^0.3.31",
     "uuid": "^14.0.0",
     "yup": "^0.32.9"
